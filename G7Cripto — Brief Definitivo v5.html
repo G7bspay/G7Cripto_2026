@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<!-- saved from url=(0092)file:///C:/Users/Administrador/OneDrive/00.DESCARGAS/g7cripto_brief_definitivo_v5%20(1).html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>G7Cripto — Brief Definitivo v5</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', sans-serif; background: #f0ede8; color: #1a1a18; padding: 2rem 1.25rem; }
+.wrap { max-width: 900px; margin: 0 auto; }
+
+/* Header */
+.doc-header { margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 0.5px solid #d0cdc5; }
+.doc-tag { font-family: 'DM Mono', monospace; font-size: 11px; color: #999; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.5rem; }
+.doc-title { font-size: 26px; font-weight: 300; color: #1a1a18; letter-spacing: -0.02em; margin-bottom: 0.25rem; }
+.doc-subtitle { font-size: 14px; color: #888; font-weight: 300; }
+.doc-meta { display: flex; gap: 16px; margin-top: 1rem; flex-wrap: wrap; }
+.meta-item { font-size: 12px; color: #999; display: flex; align-items: center; gap: 5px; }
+.meta-dot { width: 6px; height: 6px; border-radius: 50%; background: #0F6E56; display: inline-block; }
+
+/* Sections */
+.section { background: #fff; border: 0.5px solid #ddd; border-radius: 14px; padding: 1.5rem; margin-bottom: 1rem; }
+.section-internal { background: #fafaf8; border: 0.5px solid #e5e2da; border-radius: 14px; padding: 1.5rem; margin-bottom: 1rem; }
+.sec-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 1.25rem; padding-bottom: 1rem; border-bottom: 0.5px solid #ede9e2; flex-wrap: wrap; }
+.sec-num { font-family: 'DM Mono', monospace; font-size: 11px; color: #bbb; min-width: 24px; padding-top: 2px; }
+.sec-info { flex: 1; }
+.sec-title { font-size: 16px; font-weight: 500; color: #1a1a18; margin-bottom: 3px; }
+.sec-desc { font-size: 13px; color: #999; line-height: 1.5; }
+.badge { font-size: 10px; font-weight: 500; padding: 3px 10px; border-radius: 20px; white-space: nowrap; letter-spacing: 0.02em; }
+.b-red{background:#FCEBEB;color:#791F1F} .b-amber{background:#FAEEDA;color:#633806} .b-blue{background:#E6F1FB;color:#0C447C} .b-purple{background:#EEEDFE;color:#3C3489} .b-teal{background:#E1F5EE;color:#085041} .b-green{background:#EAF3DE;color:#27500A} .b-gray{background:#F1EFE8;color:#444441} .b-coral{background:#FAECE7;color:#712B13} .b-pink{background:#FBEAF0;color:#72243E}
+
+/* Fields */
+.field { margin-bottom: 1rem; }
+.field:last-child { margin-bottom: 0; }
+.lbl { font-family: 'DM Mono', monospace; font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; }
+.val { font-size: 14px; color: #1a1a18; line-height: 1.65; }
+.val-hero { font-size: 20px; font-weight: 500; line-height: 1.3; color: #1a1a18; letter-spacing: -0.01em; }
+.val-sub { font-size: 14px; color: #666; line-height: 1.65; }
+.divider { height: 0.5px; background: #ede9e2; margin: 1rem 0; }
+.intro { font-size: 13px; color: #999; margin-bottom: 1.25rem; line-height: 1.6; padding: 0.75rem 1rem; background: #fafaf8; border-radius: 8px; }
+
+/* Highlight boxes */
+.hl-green { background: #f0faf6; border-radius: 0 8px 8px 0; padding: 0.875rem 1rem; border-left: 2px solid #0F6E56; margin-bottom: 0; }
+.hl-green p { font-size: 14px; color: #085041; line-height: 1.65; }
+.hl-amber { background: #fffbf4; border-radius: 0 8px 8px 0; padding: 0.875rem 1rem; border-left: 2px solid #854F0B; }
+.hl-amber p { font-size: 13px; color: #633806; line-height: 1.55; }
+.hl-blue { background: #f4f8fe; border-radius: 0 8px 8px 0; padding: 0.875rem 1rem; border-left: 2px solid #185FA5; }
+.hl-blue p { font-size: 13px; color: #0C447C; line-height: 1.55; }
+.hl-purple { background: #f7f6ff; border-radius: 0 8px 8px 0; padding: 0.875rem 1rem; border-left: 2px solid #534AB7; }
+.hl-purple p { font-size: 13px; color: #3C3489; line-height: 1.55; }
+.hl-red { background: #fff5f5; border-radius: 0 8px 8px 0; padding: 0.875rem 1rem; border-left: 2px solid #A32D2D; }
+.hl-red p { font-size: 13px; color: #791F1F; line-height: 1.55; }
+
+/* Grids */
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+
+/* Cards */
+.card { background: #fafaf8; border-radius: 10px; padding: 1rem; border: 0.5px solid #e5e2da; }
+.card-accent { border-radius: 10px; padding: 1rem; border: 0.5px solid #e5e2da; overflow: hidden; }
+.card-title { font-size: 13px; font-weight: 500; color: #1a1a18; margin-bottom: 4px; }
+.card-sub { font-size: 12px; color: #999; line-height: 1.5; }
+.card-label { font-family: 'DM Mono', monospace; font-size: 10px; color: #aaa; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 4px; margin-top: 8px; }
+.card-label:first-child { margin-top: 0; }
+
+/* Tags */
+.tag-group { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
+.tag { font-size: 11px; padding: 3px 9px; border-radius: 20px; background: #f0ede8; color: #666; border: 0.5px solid #ddd; }
+.wtag { font-size: 11px; padding: 2px 8px; border-radius: 20px; font-weight: 500; }
+
+/* Bullets */
+.bullets { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.bullets li { font-size: 14px; color: #1a1a18; padding-left: 18px; position: relative; line-height: 1.55; }
+.bullets li::before { content: "—"; position: absolute; left: 0; color: #bbb; }
+.bullets-sm li { font-size: 13px; }
+
+/* Steps */
+.step-row { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+.step-row:last-child { margin-bottom: 0; }
+.step-n { width: 30px; height: 30px; border-radius: 50%; background: #f0ede8; border: 0.5px solid #ddd; display: flex; align-items: center; justify-content: center; font-family: 'DM Mono', monospace; font-size: 12px; font-weight: 500; color: #999; flex-shrink: 0; margin-top: 1px; }
+.step-t { font-size: 14px; font-weight: 500; color: #1a1a18; margin-bottom: 3px; }
+.step-s { font-size: 13px; color: #666; line-height: 1.55; }
+
+/* Metrics */
+.metrics { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; margin-bottom: 1rem; }
+.metric { background: #fafaf8; border-radius: 10px; padding: 1rem; text-align: center; border: 0.5px solid #e5e2da; }
+.metric-v { font-size: 24px; font-weight: 500; color: #1a1a18; letter-spacing: -0.02em; }
+.metric-l { font-size: 12px; color: #999; margin-top: 3px; }
+
+/* FAQ */
+.faq-item { padding: 0.75rem 0; border-bottom: 0.5px solid #ede9e2; }
+.faq-item:last-child { border-bottom: none; padding-bottom: 0; }
+.faq-q { font-size: 14px; font-weight: 500; color: #1a1a18; margin-bottom: 4px; }
+.faq-a { font-size: 13px; color: #666; line-height: 1.55; }
+
+/* CTA */
+.cta-box { background: #1a1a18; border-radius: 12px; padding: 1.5rem; text-align: center; }
+.cta-h { font-size: 20px; font-weight: 500; color: #fff; margin-bottom: 6px; letter-spacing: -0.01em; }
+.cta-s { font-size: 13px; color: #999; margin-bottom: 1.25rem; }
+.btn-g { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.btn-p { background: #0F6E56; color: #fff; font-size: 13px; font-weight: 500; padding: 10px 22px; border-radius: 8px; border: none; display: inline-block; }
+.btn-s { background: transparent; color: #fff; font-size: 13px; font-weight: 500; padding: 10px 22px; border-radius: 8px; border: 0.5px solid #444; display: inline-block; }
+
+/* Channel cards */
+.channel-card { border-radius: 10px; padding: 1rem; border: 0.5px solid #e5e2da; background: #fff; }
+.channel-name { font-size: 13px; font-weight: 500; color: #1a1a18; margin-bottom: 3px; }
+.channel-sub { font-size: 11px; color: #bbb; display: block; margin-bottom: 6px; font-family: 'DM Mono', monospace; text-transform: uppercase; letter-spacing: 0.04em; }
+.channel-copy { font-size: 13px; color: #444; line-height: 1.45; font-style: italic; }
+
+/* Cluster */
+.cluster-card { border-radius: 10px; padding: 1rem; border: 0.5px solid #e5e2da; }
+.cluster-label { font-family: 'DM Mono', monospace; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 5px; }
+.cluster-title { font-size: 13px; font-weight: 500; color: #1a1a18; margin-bottom: 6px; }
+.cluster-countries { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+.ctag { font-size: 11px; padding: 2px 8px; border-radius: 20px; font-weight: 500; }
+.cluster-desc { font-size: 12px; color: #888; line-height: 1.5; }
+
+/* Entry/exit cards */
+.entry-card { border-radius: 10px; border: 0.5px solid #e5e2da; overflow: hidden; }
+.entry-top { padding: 0.875rem 1rem; }
+.entry-num { font-family: 'DM Mono', monospace; font-size: 10px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 3px; }
+.entry-title { font-size: 14px; font-weight: 500; color: #1a1a18; margin-bottom: 3px; }
+.entry-hook { font-size: 12px; line-height: 1.4; }
+.entry-body { padding: 0.75rem 1rem; border-top: 0.5px solid #e5e2da; }
+.entry-text { font-size: 12px; color: #666; line-height: 1.6; }
+.entry-footer { padding: 0.625rem 1rem; border-top: 0.5px solid #e5e2da; }
+.friction-row { display: flex; align-items: center; gap: 6px; }
+.friction-lbl { font-size: 11px; color: #aaa; white-space: nowrap; }
+.friction-bar { flex: 1; height: 3px; border-radius: 2px; background: #e5e2da; overflow: hidden; }
+.friction-fill { height: 100%; border-radius: 2px; }
+.friction-val { font-size: 11px; font-weight: 500; white-space: nowrap; }
+
+/* Simulador */
+.sim-output { background: #f0faf6; border-radius: 10px; padding: 1rem; border: 0.5px solid #9FE1CB; }
+.sim-output-label { font-size: 12px; color: #0F6E56; margin-bottom: 4px; font-weight: 500; }
+.sim-output-val { font-size: 13px; color: #085041; line-height: 1.5; }
+
+/* País table */
+.pais-row { display: grid; grid-template-columns: 140px 80px 1fr; gap: 10px; align-items: center; padding: 0.6rem 0.75rem; border-radius: 8px; background: #fafaf8; margin-bottom: 6px; }
+.pais-name { font-size: 13px; font-weight: 500; color: #1a1a18; }
+.pais-moneda { font-family: 'DM Mono', monospace; font-size: 12px; color: #888; }
+.pais-note { font-size: 12px; color: #888; line-height: 1.4; }
+
+/* Ecosystem */
+.eco-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+.eco-card { border-radius: 10px; padding: 1rem; border: 0.5px solid #e5e2da; text-align: center; }
+.eco-product { font-size: 14px; font-weight: 500; color: #1a1a18; margin-bottom: 3px; }
+.eco-audience { font-size: 12px; color: #999; margin-bottom: 6px; }
+.eco-focus { font-size: 12px; color: #666; }
+.eco-active { border-color: #0F6E56; background: #f0faf6; }
+.eco-active .eco-product { color: #085041; }
+
+@media (max-width: 600px) {
+  .grid2, .grid3, .metrics, .eco-grid { grid-template-columns: 1fr; }
+  .pais-row { grid-template-columns: 1fr 1fr; }
+  .pais-note { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HEADER -->
+  <div class="doc-header">
+    <div class="doc-tag">G7Cripto · Brief Definitivo · v5</div>
+    <div class="doc-title">Landing Page — Brief Completo</div>
+    <div class="doc-subtitle">Información 100% validada · Modelo independiente · LATAM</div>
+    <div class="doc-meta">
+      <span class="meta-item"><span class="meta-dot"></span> Canales: Google Ads · Meta · TikTok</span>
+      <span class="meta-item"><span class="meta-dot"></span> 7 países LATAM</span>
+      <span class="meta-item"><span class="meta-dot"></span> Audiencia: modelo independiente</span>
+      <span class="meta-item"><span class="meta-dot"></span> Objetivo: descargas + conversión</span>
+    </div>
+  </div>
+
+  <!-- 00 — CONTEXTO ESTRATÉGICO -->
+  <div class="section-internal">
+    <div class="sec-header">
+      <span class="sec-num">00</span>
+      <div class="sec-info">
+        <div class="sec-title">Contexto estratégico</div>
+        <div class="sec-desc">Marco de referencia interno. No va en la landing.</div>
+      </div>
+      <span class="badge b-gray">Interno</span>
+    </div>
+
+    <div class="field">
+      <div class="lbl">Qué es G7Cripto (definición real)</div>
+      <div class="val-sub">Infraestructura de pagos cripto-fiat para modelos independientes de streaming digital en LATAM. Consolida pagos de múltiples plataformas en un saldo único en USD. El modelo retira cuando quiere, recibe el mismo día, sin montos mínimos, en cripto o en su moneda local.</div>
+    </div>
+    <div class="divider"></div>
+
+    <div class="field">
+      <div class="lbl">Ecosistema de productos G7</div>
+      <div class="eco-grid">
+        <div class="eco-card eco-active">
+          <div class="eco-product">G7Cripto</div>
+          <div class="eco-audience">Modelos independientes</div>
+          <div class="eco-focus">B2C · Ads · Esta landing</div>
+        </div>
+        <div class="eco-card">
+          <div class="eco-product">G7Pagos</div>
+          <div class="eco-audience">Estudios y agencias</div>
+          <div class="eco-focus">B2B · g7pagos.com</div>
+        </div>
+        <div class="eco-card">
+          <div class="eco-product">G7BSPay</div>
+          <div class="eco-audience">Base operativa actual</div>
+          <div class="eco-focus">En transición hacia G7Cripto</div>
+        </div>
+      </div>
+    </div>
+    <div class="divider"></div>
+
+    <div class="field">
+      <div class="lbl">Arquitectura de cobro — 3 entradas · 2 salidas · 1 destino</div>
+      <div class="grid3" style="margin-bottom: 10px;">
+        <div class="entry-card">
+          <div class="entry-top" style="background:#f4f8fe;">
+            <div class="entry-num" style="color:#185FA5;">Entrada A</div>
+            <div class="entry-title">USD vía ACH</div>
+            <div class="entry-hook" style="color:#185FA5;">Plataformas que pagan en USD directo a G7USA</div>
+          </div>
+          <div class="entry-body">
+            <div class="entry-text">La plataforma envía USD por ACH a cuentas de G7 Business Solutions Corp (Florida). Se acredita en el saldo del modelo dentro de la app.</div>
+          </div>
+          <div class="entry-footer">
+            <div class="friction-row">
+              <span class="friction-lbl">Fricción</span>
+              <div class="friction-bar"><div class="friction-fill" style="width:40%;background:#BA7517;"></div></div>
+              <span class="friction-val" style="color:#854F0B;">Media</span>
+            </div>
+          </div>
+        </div>
+        <div class="entry-card">
+          <div class="entry-top" style="background:#f7f6ff;">
+            <div class="entry-num" style="color:#534AB7;">Entrada B</div>
+            <div class="entry-title">Cripto directo</div>
+            <div class="entry-hook" style="color:#534AB7;">Plataformas que pagan en cripto</div>
+          </div>
+          <div class="entry-body">
+            <div class="card-label">Monedas disponibles</div>
+            <div class="tag-group" style="margin-top: 0; margin-bottom: 6px;">
+              <span class="wtag" style="background:#EEEDFE;color:#3C3489;">USDT</span>
+              <span class="wtag" style="background:#EEEDFE;color:#3C3489;">USDC</span>
+              <span class="wtag" style="background:#EEEDFE;color:#3C3489;">BTC</span>
+              <span class="wtag" style="background:#EEEDFE;color:#3C3489;">ETH</span>
+              <span class="wtag" style="background:#F1EFE8;color:#444441;">+350 vía Binance</span>
+            </div>
+            <div class="entry-text">Wallets G7BS en Binance Link/CaaS. Flujo más directo. Se convierte a USD y suma al saldo del modelo.</div>
+          </div>
+          <div class="entry-footer">
+            <div class="friction-row">
+              <span class="friction-lbl">Fricción</span>
+              <div class="friction-bar"><div class="friction-fill" style="width:18%;background:#639922;"></div></div>
+              <span class="friction-val" style="color:#3B6D11;">Baja</span>
+            </div>
+          </div>
+        </div>
+        <div class="entry-card">
+          <div class="entry-top" style="background:#f0faf6;">
+            <div class="entry-num" style="color:#0F6E56;">Entrada C</div>
+            <div class="entry-title">Vía Cosmo Payment</div>
+            <div class="entry-hook" style="color:#0F6E56;">Plataformas con restricciones de pago a terceros</div>
+          </div>
+          <div class="entry-body">
+            <div class="entry-text">G7Cripto crea cuenta Cosmo vinculada a G7BS. La plataforma paga a esa cuenta. Cosmo envía USDC a wallets G7BS. El modelo no interactúa con Cosmo — es invisible para él.</div>
+          </div>
+          <div class="entry-footer">
+            <div class="friction-row">
+              <span class="friction-lbl">Fricción</span>
+              <div class="friction-bar"><div class="friction-fill" style="width:28%;background:#639922;"></div></div>
+              <span class="friction-val" style="color:#3B6D11;">Baja-media</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid2">
+        <div class="entry-card">
+          <div class="entry-top" style="background:#f7f6ff;">
+            <div class="entry-num" style="color:#534AB7;">Salida 1 — Cripto</div>
+            <div class="entry-title">Wallet cripto personal</div>
+          </div>
+          <div class="entry-body">
+            <div class="entry-text">USDT, USDC, BTC, ETH y +350 monedas disponibles vía Binance Link. El modelo recibe directo en su wallet personal. Sin conversión. Mínima fricción.</div>
+          </div>
+          <div class="entry-footer">
+            <div class="friction-row">
+              <span class="friction-lbl">Fricción</span>
+              <div class="friction-bar"><div class="friction-fill" style="width:12%;background:#639922;"></div></div>
+              <span class="friction-val" style="color:#3B6D11;">Mínima</span>
+            </div>
+          </div>
+        </div>
+        <div class="entry-card">
+          <div class="entry-top" style="background:#f0faf6;">
+            <div class="entry-num" style="color:#0F6E56;">Salida 2 — Fiat</div>
+            <div class="entry-title">Banco local en moneda local</div>
+          </div>
+          <div class="entry-body">
+            <div class="entry-text">Conversión vía Global66: saldo USD → moneda local → banco del modelo. EC y PA reciben en USD directo (países dolarizados). Same-day al solicitar.</div>
+          </div>
+          <div class="entry-footer">
+            <div class="friction-row">
+              <span class="friction-lbl">Fricción</span>
+              <div class="friction-bar"><div class="friction-fill" style="width:32%;background:#BA7517;"></div></div>
+              <span class="friction-val" style="color:#854F0B;">Baja-media</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="divider"></div>
+
+    <div class="field">
+      <div class="lbl">Experiencia de saldo — cómo funciona realmente</div>
+      <div class="hl-purple"><p>Los pagos de todas las plataformas se consolidan en un saldo único en USD dentro de la app. El modelo acumula sin límite de tiempo y solicita su monetización cuando quiere. Al solicitar, recibe el mismo día. Sin montos mínimos.</p></div>
+    </div>
+    <div class="divider"></div>
+
+    <div class="field">
+      <div class="lbl">Cobertura geográfica — 7 países</div>
+      <div class="pais-row" style="background:#fff; font-weight:500; padding: 0.4rem 0.75rem; margin-bottom: 8px;">
+        <span style="font-size:11px;color:#aaa;font-family:&#39;DM Mono&#39;,monospace;text-transform:uppercase;letter-spacing:0.05em;">País</span>
+        <span style="font-size:11px;color:#aaa;font-family:&#39;DM Mono&#39;,monospace;text-transform:uppercase;letter-spacing:0.05em;">Moneda</span>
+        <span style="font-size:11px;color:#aaa;font-family:&#39;DM Mono&#39;,monospace;text-transform:uppercase;letter-spacing:0.05em;">Nota clave</span>
+      </div>
+      <div class="pais-row"><span class="pais-name">Colombia</span><span class="pais-moneda">COP</span><span class="pais-note">Mayor volumen del gremio. Dolor financiero alto. Prioridad ads #1.</span></div>
+      <div class="pais-row"><span class="pais-name">México</span><span class="pais-moneda">MXN</span><span class="pais-note">Segundo mercado. Gremio creciente. Prioridad ads #2.</span></div>
+      <div class="pais-row"><span class="pais-name">Argentina</span><span class="pais-moneda">ARS</span><span class="pais-note">Contexto económico extremo. Cripto = refugio. Copy diferenciado.</span></div>
+      <div class="pais-row"><span class="pais-name">Chile</span><span class="pais-moneda">CLP</span><span class="pais-note">Sistema estable. Copy de eficiencia, no de urgencia.</span></div>
+      <div class="pais-row"><span class="pais-name">Ecuador</span><span class="pais-moneda">USD</span><span class="pais-note">Dolarizado. Retiro en USD directo. Sin conversión.</span></div>
+      <div class="pais-row"><span class="pais-name">Panamá</span><span class="pais-moneda">USD</span><span class="pais-note">Dolarizado. Retiro en USD directo. Sin conversión.</span></div>
+      <div class="pais-row"><span class="pais-name">Uruguay</span><span class="pais-moneda">UYU</span><span class="pais-note">Mercado pequeño y estable. Copy aspiracional. Inversión mínima.</span></div>
+    </div>
+    <div class="divider"></div>
+
+    <div class="field">
+      <div class="lbl">Segmentación por cluster — copy y pauta</div>
+      <div class="grid3">
+        <div class="cluster-card">
+          <div class="cluster-label" style="color:#791F1F;">Cluster A — Urgencia</div>
+          <div class="cluster-title">El sistema les falla activamente</div>
+          <div class="cluster-countries">
+            <span class="ctag" style="background:#FCEBEB;color:#791F1F;">Colombia</span>
+            <span class="ctag" style="background:#FCEBEB;color:#791F1F;">México</span>
+            <span class="ctag" style="background:#FCEBEB;color:#791F1F;">Argentina</span>
+          </div>
+          <div class="cluster-desc">Copy de dolor → solución urgente. Mayor inversión en Meta y TikTok. ARG con énfasis en cripto como refugio económico.</div>
+        </div>
+        <div class="cluster-card">
+          <div class="cluster-label" style="color:#633806;">Cluster B — Eficiencia</div>
+          <div class="cluster-title">El sistema funciona pero es caro</div>
+          <div class="cluster-countries">
+            <span class="ctag" style="background:#FAEEDA;color:#633806;">Chile</span>
+            <span class="ctag" style="background:#FAEEDA;color:#633806;">Ecuador</span>
+            <span class="ctag" style="background:#FAEEDA;color:#633806;">Panamá</span>
+          </div>
+          <div class="cluster-desc">Copy de velocidad y control. EC y PA: quitar referencia a tasa de cambio. Énfasis en consolidación multi-plataforma.</div>
+        </div>
+        <div class="cluster-card">
+          <div class="cluster-label" style="color:#085041;">Cluster C — Aspiracional</div>
+          <div class="cluster-title">Mercado pequeño y estable</div>
+          <div class="cluster-countries">
+            <span class="ctag" style="background:#E1F5EE;color:#085041;">Uruguay</span>
+          </div>
+          <div class="cluster-desc">Copy aspiracional. Estándar más avanzado para cobrar ingresos digitales. Inversión mínima en esta fase.</div>
+        </div>
+      </div>
+    </div>
+    <div class="divider"></div>
+
+    <div class="field">
+      <div class="lbl">Reglas de lenguaje — toda la landing</div>
+      <div class="hl-amber"><p>Lenguaje aspiracional, financiero y neutro en todo momento. El gremio se reconoce sin que se nombre directamente. Nunca explícito. No mencionar Cosmo Payment en copy de cara al modelo. No decir que G7Cripto "guarda" o "custodia" el dinero. No prometer rendimientos.</p></div>
+    </div>
+  </div>
+
+  <!-- 01 — HERO -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">01</span>
+      <div class="sec-info">
+        <div class="sec-title">Hero</div>
+        <div class="sec-desc">Primer impacto. Define si el usuario sigue leyendo o no.</div>
+      </div>
+      <span class="badge b-red">Crítico</span>
+    </div>
+
+    <div class="field">
+      <div class="lbl">Headline principal</div>
+      <div class="val-hero">Todas tus plataformas, un solo saldo. Retirá cuando quieras, en tu país, el mismo día.</div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">Subheadline</div>
+      <div class="val-sub">G7Cripto consolida los pagos de todas tus plataformas internacionales en un saldo en USD. Activá tu wallet verificada, acumulá sin límite y retirá en cripto o en tu moneda local — sin montos mínimos, el mismo día que lo solicitás.</div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">CTA principal</div>
+      <div class="tag-group">
+        <span class="badge b-teal">Descargar en Google Play</span>
+        <span class="badge b-teal">Descargar en App Store</span>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">Variante de headline por canal de pauta</div>
+      <div class="grid3">
+        <div class="channel-card">
+          <div class="channel-name">Google Ads</div>
+          <span class="channel-sub">Búsqueda con intención</span>
+          <div class="channel-copy">"Cobra tus plataformas digitales en LATAM — Un saldo, retiro same-day, sin mínimos"</div>
+        </div>
+        <div class="channel-card">
+          <div class="channel-name">Meta</div>
+          <span class="channel-sub">Feed + Stories</span>
+          <div class="channel-copy">"¿Tus plataformas pagan en USD o cripto? Con G7Cripto todo llega a un solo saldo. Retirás cuando quieras."</div>
+        </div>
+        <div class="channel-card">
+          <div class="channel-name">TikTok</div>
+          <span class="channel-sub">Gancho 3 segundos</span>
+          <div class="channel-copy">"Así acumulan y retiran sus pagos los creadores digitales en LATAM sin perder plata en el camino."</div>
+        </div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">Apoyo visual recomendado</div>
+      <div class="val-sub">App mostrando saldo consolidado en USD con múltiples entradas de plataformas. Botones "Retirar en cripto" y "Retirar en pesos/local". Estética dark premium. Sin contenido explícito.</div>
+    </div>
+  </div>
+
+  <!-- 02 — PROBLEMA -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">02</span>
+      <div class="sec-info">
+        <div class="sec-title">El problema</div>
+        <div class="sec-desc">Activa el dolor. El usuario debe sentir que lo entendemos antes de ver la solución.</div>
+      </div>
+      <span class="badge b-amber">Conexión emocional</span>
+    </div>
+
+    <div class="field">
+      <div class="lbl">Título del bloque</div>
+      <div class="val">Ganás en varias plataformas. El sistema financiero no sabe qué hacer con eso.</div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">Bullets de dolor</div>
+      <ul class="bullets">
+        <li>Cada plataforma paga diferente — USD, cripto, distintos días — y no hay forma de verlo junto</li>
+        <li>Cuentas bloqueadas sin aviso en soluciones que no entienden tu modelo de negocio</li>
+        <li>Comisiones del 5% al 15% que se van en conversiones y transferencias intermedias</li>
+        <li>Días o semanas de espera para recibir dinero que ya es tuyo</li>
+        <li>Sin contrato, sin trazabilidad, sin respaldo real cuando algo falla</li>
+      </ul>
+    </div>
+    <div class="divider"></div>
+    <div class="hl-green"><p>El gremio del streaming digital en LATAM genera millones en USD cada mes. Merece una infraestructura que lo entienda, lo consolide y lo respalde.</p></div>
+  </div>
+
+  <!-- 03 — SOLUCIÓN -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">03</span>
+      <div class="sec-info">
+        <div class="sec-title">La solución</div>
+        <div class="sec-desc">Aquí se vende. Cada palabra debe responder a un dolor específico.</div>
+      </div>
+      <span class="badge b-blue">Conversión</span>
+    </div>
+
+    <div class="field">
+      <div class="lbl">Título del bloque</div>
+      <div class="val">G7Cripto: un saldo, todas tus plataformas, vos decidís cuándo y cómo cobrar.</div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">Propuesta central</div>
+      <div class="val-sub">No somos un banco ni un exchange. Somos la infraestructura que recibe los pagos de todas tus plataformas — en USD, cripto o cualquier método — los consolida en un solo saldo y te deja retirar cuando quieras, en cripto o en tu moneda local.</div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">Tres formas en que recibimos tus pagos</div>
+      <div class="grid3">
+        <div class="card">
+          <div class="card-title">USD vía ACH</div>
+          <div class="card-sub">Tu plataforma envía USD directo a nuestras cuentas en Florida. Sin intermediarios adicionales.</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Cripto directo</div>
+          <div class="card-sub">USDT, USDC, BTC, ETH y más de 350 criptomonedas disponibles vía Binance Link.</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Cualquier plataforma</div>
+          <div class="card-sub">Incluso si tu plataforma tiene restricciones para pagar a terceros. Tenemos solución para eso.</div>
+        </div>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">Dos formas en que retirás</div>
+      <div class="grid2">
+        <div class="card">
+          <div class="card-title">Cripto a tu wallet personal</div>
+          <div class="card-sub">USDT, USDC, BTC, ETH y más. Directo a tu wallet. Sin conversión. Mínima fricción.</div>
+        </div>
+        <div class="card">
+          <div class="card-title">Fiat en tu banco local</div>
+          <div class="card-sub">Convertimos tu saldo a tu moneda local y te transferimos directo a tu cuenta bancaria. Mismo día.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04 — CÓMO FUNCIONA -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">04</span>
+      <div class="sec-info">
+        <div class="sec-title">Cómo funciona</div>
+        <div class="sec-desc">4 pasos simples. Sin tecnicismos. Elimina fricción mental antes del download.</div>
+      </div>
+      <span class="badge b-purple">Claridad = conversión</span>
+    </div>
+
+    <div class="step-row">
+      <div class="step-n">1</div>
+      <div>
+        <div class="step-t">Descargás la app y verificás tu identidad</div>
+        <div class="step-s">KYC obligatorio desde el primer día. Subís tu documento, firmás el contrato digital y quedás habilitado para operar. Tu wallet se activa automáticamente con infraestructura Binance Link.</div>
+      </div>
+    </div>
+    <div class="step-row">
+      <div class="step-n">2</div>
+      <div>
+        <div class="step-t">Tus plataformas nos pagan</div>
+        <div class="step-s">Recibimos en USD vía ACH, en cripto (USDT, USDC, BTC, ETH y +350 monedas vía Binance) o por cualquier método que use tu plataforma. Todo se convierte y se suma a tu saldo en USD dentro de la app.</div>
+      </div>
+    </div>
+    <div class="step-row">
+      <div class="step-n">3</div>
+      <div>
+        <div class="step-t">Acumulás tu saldo sin límite</div>
+        <div class="step-s">Todos tus pagos, de todas tus plataformas, en un solo lugar. Tu saldo en USD crece cada vez que una plataforma paga. Sin límite de tiempo. Sin montos mínimos. Vos decidís cuándo retirar.</div>
+      </div>
+    </div>
+    <div class="step-row">
+      <div class="step-n">4</div>
+      <div>
+        <div class="step-t">Solicitás tu retiro — recibís el mismo día</div>
+        <div class="step-s">Elegís: cripto directo a tu wallet personal, o transferencia en tu moneda local a tu banco. Sin montos mínimos. El mismo día que lo solicitás, el dinero está en tu cuenta.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 05 — BENEFICIOS -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">05</span>
+      <div class="sec-info">
+        <div class="sec-title">Beneficios clave</div>
+        <div class="sec-desc">Refuerzo visual. Máximo 6 items. Mostrar como íconos/cards en la landing.</div>
+      </div>
+      <span class="badge b-gray">Refuerzo</span>
+    </div>
+
+    <div class="grid3">
+      <div class="card">
+        <div class="card-title">Consolidación total</div>
+        <div class="card-sub">Todas tus plataformas en un solo saldo en USD. Sin malabarismos entre cuentas.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Same-day al retirar</div>
+        <div class="card-sub">Solicitás tu retiro y el mismo día recibís. Sin esperas innecesarias.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Sin montos mínimos</div>
+        <div class="card-sub">Retirás lo que quieras, cuando quieras. Sin restricciones de monto.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">+350 criptomonedas</div>
+        <div class="card-sub">Binance Link disponible. USDT, USDC, BTC, ETH y cientos más.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Wallet verificada</div>
+        <div class="card-sub">KYC + contrato digital desde el onboarding. Tu identidad y tu dinero protegidos.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">7 países LATAM</div>
+        <div class="card-sub">CO, MX, AR, CL, EC, PA y UY. Moneda local o USD según tu país.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 06 — SIMULADOR -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">06</span>
+      <div class="sec-info">
+        <div class="sec-title">Simulador de conversión</div>
+        <div class="sec-desc">Mayor acelerador de conversión de la landing. El usuario ve su número real y quiere descargar.</div>
+      </div>
+      <span class="badge b-green">Alta conversión</span>
+    </div>
+
+    <div class="field">
+      <div class="lbl">Título del bloque</div>
+      <div class="val">¿Cuánto recibirías si retirás hoy tu saldo?</div>
+    </div>
+    <div class="field">
+      <div class="lbl">Subtítulo</div>
+      <div class="val-sub">Ingresá el monto acumulado en USD y elegí tu país y método de retiro. Te mostramos cuánto llega a tu cuenta.</div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">Inputs del simulador</div>
+      <ul class="bullets bullets-sm">
+        <li>Monto en USD (input numérico — sin monto mínimo)</li>
+        <li>País: CO / MX / AR / CL / EC / PA / UY</li>
+        <li>Método de retiro: Wallet cripto (elegir moneda) / Banco local</li>
+      </ul>
+    </div>
+    <div class="field">
+      <div class="lbl">Output mostrado</div>
+      <div class="sim-output">
+        <div class="sim-output-label">Ejemplo de output para Colombia · $500 USD · Banco local</div>
+        <div class="sim-output-val">Recibís: $2.050.000 COP · Comisión: X% · Tiempo: mismo día al solicitar</div>
+      </div>
+      <div style="margin-top: 8px;" class="hl-blue"><p>EC y PA: output en USD directo, sin conversión. Mostrar como "Recibís: $XXX USD en tu banco"</p></div>
+    </div>
+    <div class="divider"></div>
+    <div class="hl-green"><p>CTA inmediato post-resultado: "Quiero retirar este monto — Descargar G7Cripto"</p></div>
+  </div>
+
+  <!-- 07 — PRUEBA SOCIAL -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">07</span>
+      <div class="sec-info">
+        <div class="sec-title">Prueba social</div>
+        <div class="sec-desc">Solo métricas reales y testimonios neutros. Sin referencias a actividad o plataformas.</div>
+      </div>
+      <span class="badge b-amber">Confianza</span>
+    </div>
+
+    <div class="metrics">
+      <div class="metric"><div class="metric-v">7</div><div class="metric-l">Países en LATAM</div></div>
+      <div class="metric"><div class="metric-v">+3 años</div><div class="metric-l">Operando en el mercado</div></div>
+      <div class="metric"><div class="metric-v">Same day</div><div class="metric-l">Al solicitar retiro</div></div>
+    </div>
+
+    <div class="field">
+      <div class="lbl">Testimonios — solo resultado financiero y experiencia de uso</div>
+      <ul class="bullets">
+        <li>"Por fin tengo todo en un solo lugar. Lo que me pagan de diferentes plataformas, en un solo saldo." — Modelo independiente, Colombia</li>
+        <li>"Pedí mi retiro un martes y el mismo día estaba en mi cuenta. Sin mínimos, sin esperas." — Creadora digital, México</li>
+        <li>"Elegí recibir en USDT directo a mi wallet. El proceso fue en minutos desde la app." — Modelo independiente, Argentina</li>
+      </ul>
+    </div>
+    <div class="divider"></div>
+    <div class="hl-amber"><p>Los testimonios no mencionan plataformas, tipo de contenido ni actividad específica. Solo experiencia de uso y resultado financiero.</p></div>
+  </div>
+
+  <!-- 08 — CONFIANZA LEGAL -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">08</span>
+      <div class="sec-info">
+        <div class="sec-title">Bloque de confianza institucional</div>
+        <div class="sec-desc">Badge de respaldo, no advertencia legal. Debe sentirse como fortaleza, no como disclaimer.</div>
+      </div>
+      <span class="badge b-gray">Respaldo</span>
+    </div>
+
+    <div class="hl-green" style="margin-bottom: 1rem;"><p>"G7Cripto opera sobre infraestructura de G7Fintech SAS, con Binance Link como tecnología de wallets y Global66 como plataforma de dispersión fiat. Tu saldo, respaldado por las redes financieras más sólidas del mercado."</p></div>
+
+    <div class="field">
+      <div class="lbl">Badges de confianza visual</div>
+      <div class="tag-group">
+        <span class="tag">Wallet by Binance Link</span>
+        <span class="tag">+350 criptomonedas</span>
+        <span class="tag">Dispersión by Global66</span>
+        <span class="tag">KYC / KYB obligatorio</span>
+        <span class="tag">SAGRILAFT</span>
+        <span class="tag">Contratos digitales</span>
+        <span class="tag">Non-custodial</span>
+        <span class="tag">G7Fintech SAS</span>
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">CTA secundario</div>
+      <div class="val-sub">Ver información legal → (link discreto, tipografía pequeña)</div>
+    </div>
+    <div class="divider"></div>
+    <div class="field">
+      <div class="lbl">Link discreto para estudios y agencias</div>
+      <div class="val-sub">¿Sos estudio o agencia? Conocé G7Pagos → g7pagos.com (al pie de página, sin prominencia)</div>
+    </div>
+  </div>
+
+  <!-- 09 — FAQ -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">09</span>
+      <div class="sec-info">
+        <div class="sec-title">FAQ</div>
+        <div class="sec-desc">Obligatorio para aprobación de ads en Google, Meta y TikTok. Reduce fricción antes del CTA final.</div>
+      </div>
+      <span class="badge b-blue">Obligatorio — 3 canales</span>
+    </div>
+
+    <div class="faq-item">
+      <div class="faq-q">¿Cómo llegan los pagos de mis plataformas a G7Cripto?</div>
+      <div class="faq-a">Tu plataforma puede pagarte en USD vía ACH a nuestras cuentas en Florida, o en cripto (USDT, USDC, BTC, ETH y más de 350 monedas vía Binance Link). Si tu plataforma tiene restricciones para pagar a terceros, también tenemos solución — gestionamos el flujo de forma que el dinero llegue igual. Vos no necesitás hacer nada técnico.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Cómo funciona el saldo en la app?</div>
+      <div class="faq-a">Todos los pagos que recibimos de tus plataformas se consolidan en un único saldo en USD dentro de la app. Podés acumular pagos de múltiples plataformas sin límite de tiempo. Cuando querés retirar, solicitás tu monetización y recibís el mismo día.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Hay un monto mínimo para retirar?</div>
+      <div class="faq-a">No. Podés solicitar tu retiro por cualquier monto, sin restricciones.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Cuánto tarda en llegar mi dinero cuando retiro?</div>
+      <div class="faq-a">El mismo día que solicitás tu monetización. Los únicos retrasos posibles son por revisiones de compliance, congestión blockchain o demoras bancarias externas ajenas a G7Cripto.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Puedo elegir entre cripto y fiat en cada retiro?</div>
+      <div class="faq-a">Sí. Cada vez que retirás podés elegir: cripto directo a tu wallet personal (USDT, USDC, BTC, ETH y más de 350 monedas disponibles), o transferencia en tu moneda local a tu cuenta bancaria.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿En qué países está disponible?</div>
+      <div class="faq-a">Colombia, México, Argentina, Chile, Ecuador, Panamá y Uruguay. En Ecuador y Panamá el retiro es en USD directamente, ya que son países dolarizados. En el resto, convertimos a tu moneda local.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿G7Cripto custodia mi dinero?</div>
+      <div class="faq-a">No. G7Cripto es non-custodial. La tecnología de wallets la provee Binance Link y la dispersión fiat la ejecuta Global66. G7Cripto orquesta el flujo sin retener fondos propios.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Qué necesito para registrarme?</div>
+      <div class="faq-a">Documento de identidad, verificación KYC y firma del contrato digital. Todo desde la app, en minutos. Tu wallet se activa automáticamente una vez completado el proceso.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">¿Es seguro? ¿Cómo protegen mis datos?</div>
+      <div class="faq-a">Sí. KYC obligatorio, contratos digitales, datos encriptados. Binance y Global66 aplican sus propios controles AML/KYC. G7Cripto cumple con SAGRILAFT y monitoreo transaccional. Tu información no se comparte con terceros.</div>
+    </div>
+  </div>
+
+  <!-- 10 — CTA FINAL -->
+  <div class="section">
+    <div class="sec-header">
+      <span class="sec-num">10</span>
+      <div class="sec-info">
+        <div class="sec-title">CTA final</div>
+        <div class="sec-desc">Cierre de máxima conversión. El headline resume el diferencial completo.</div>
+      </div>
+      <span class="badge b-red">Cierre</span>
+    </div>
+
+    <div class="cta-box">
+      <div class="cta-h">Acumulá. Retirá cuando quieras. Recibís el mismo día.</div>
+      <div class="cta-s">Descargá la app, verificá en minutos y empezá a consolidar todos tus pagos en un solo lugar.</div>
+      <div class="btn-g">
+        <div class="btn-p">Descargar en Google Play</div>
+        <div class="btn-s">Descargar en App Store</div>
+      </div>
+    </div>
+
+    <div style="margin-top: 1rem;">
+      <div class="lbl">Tags de refuerzo bajo los botones</div>
+      <div class="tag-group">
+        <span class="tag">Sin montos mínimos</span>
+        <span class="tag">Same-day al solicitar</span>
+        <span class="tag">+350 criptomonedas</span>
+        <span class="tag">Wallet by Binance Link</span>
+        <span class="tag">7 países LATAM</span>
+        <span class="tag">KYC en minutos</span>
+        <span class="tag">Non-custodial</span>
+        <span class="tag">G7Fintech SAS</span>
+      </div>
+    </div>
+    <div style="margin-top: 10px;">
+      <div class="hl-blue"><p>Compliance de pauta: lenguaje neutro sin promesas de rendimiento, sin referencias explícitas al nicho, FAQ visible y términos legales accesibles. Estructurado para aprobación en Google Ads, Meta y TikTok en categorías financieras.</p></div>
+    </div>
+  </div>
+
+</div>
+
+
+</body></html>
